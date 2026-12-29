@@ -14,7 +14,7 @@ Shop projects cut on a hobby CNC router: DXF drawings, Vectric files and G-code 
 | `drill-cabinet` | Drill, charger and battery wall cabinet |
 | `nail-gun-box` | Box for 4 nail guns that bolts to the side of the drill cabinet |
 
-Each folder has the DXFs, plus a `gcode` folder with toolpaths and a `toolpath-preview.png`.
+Each folder has the DXFs, a picture of the finished project, and a `gcode` folder with toolpaths and a `toolpath-preview.png`.
 
 - **The G-code in this set has been checked in simulation only.** It had not been test cut when this was written.
 - **Material:** plywood measuring 0.770" (19.56 mm), on 48" x 30" sheets. Backs are 1/4" ply. The slots are sized for this thickness, so other plywood needs different files.
@@ -28,9 +28,13 @@ Each folder has the DXFs, plus a `gcode` folder with toolpaths and a `toolpath-p
 
 DXF layers: `CUT_OUTSIDE`, `CUT_INSIDE`, `POCKET_0.25_DEEP`. Don't cut `STOCK_NO_CUT` or `LABELS_NO_CUT`.
 
+## Door drying rack: `drying rack cnc`
+
+Knock-down rack for 10 cabinet doors. It includes the Python script that rebuilds the DXFs for your plywood thickness. See [its README](drying%20rack%20cnc/README.md).
+
 ## Everything else
 
-`cabinet_helpers`, `drying rack cnc` and the G-code files in the main folder are from other jobs. Check the depth, bit and material in each file before using it.
+`cabinet_helpers` and the G-code files in the main folder are from other jobs. Check the depth, bit and material in each file before using it.
 
 ## License
 
